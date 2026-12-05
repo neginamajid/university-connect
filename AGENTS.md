@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Translations live in src/lib/i18n.ts; fa/ps set dir=rtl on <html>. Why: one dictionary per language keeps all three in sync.
+- App install is a PWA manifest (public/manifest.webmanifest). Why: no native mobile app on this project.
